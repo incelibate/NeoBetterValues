@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoBetterValues - All Values</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg" href="icon.svg">
+    <script src="theme.js"></script>
+    <script src="translations.js"></script>
+    <script src="data.js"></script>
+    <script src="i18n.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <h1 data-i18n="allValuesTitle">All Values</h1>
+        <p class="intro-text" data-i18n="allValuesIntro">
+            Below is a collection of all values included in NeoBetterValues. Click on any icon to view its detailed description and original source.
+        </p>
+
+        <input id="search-box" class="search-box" type="search" autocomplete="off" aria-label="Search">
+        <div id="values-container"></div>
+
+        <div id="buttons" style="margin-top: 40px; padding-bottom: 60px;">
+            <button onclick="location.href='index.html'" data-i18n="back">Back</button>
+        </div>
+    </div>
+
+    <script>
+        function renderValues() {
+            const container = document.getElementById('values-container');
+            if (!container) return;
+            const box = document.getElementById('search-box');
+            if (box) box.placeholder = I18n.t('searchPlaceholder');
+            const q = box ? box.value.trim().toLowerCase() : '';
+            container.innerHTML = '';
+            let shown = 0;
+
+            categories.forEach(category => {
+                const valueIds = (categoryValues[category] || []).filter(id =>
+                    !q || I18n.getValueName(category, id).toLowerCase().includes(q) || id.replace(/_/g, ' ').includes(q));
+                if (!valueIds.length) return;
+
+                const section = document.createElement('div');
+                section.className = 'category-section';
+
+                const title = document.createElement('h2');
+                title.className = 'category-title';
+                title.innerText = I18n.getCategoryTitle(category);
+                section.appendChild(title);
+
+                const flexContainer = document.createElement('div');
+                flexContainer.className = 'values-flex-container';
+
+                valueIds.forEach(id => {
+                    shown++;
+                    const wrapper = document.createElement('a');
+                    wrapper.className = 'result-item';
+                    wrapper.href = `description.html?id=${id}&cat=${category}`;
+                    wrapper.style.textDecoration = 'none';
+                    wrapper.style.color = 'inherit';
+
+                    const img = createValueIcon(category, id, 'result-icon', I18n.getValueName(category, id));
+
+                    const name = document.createElement('p');
+                    name.innerText = I18n.getValueName(category, id);
+                    name.className = 'result-text';
+
+                    wrapper.appendChild(img);
+                    wrapper.appendChild(name);
+                    flexContainer.appendChild(wrapper);
+                });
+
+                section.appendChild(flexContainer);
+                container.appendChild(section);
+            });
+
+            if (!shown) {
+                const empty = document.createElement('p');
+                empty.className = 'search-empty';
+                empty.innerText = I18n.t('noSearchResults');
+                container.appendChild(empty);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const box = document.getElementById('search-box');
+            if (box) box.addEventListener('input', renderValues);
+            renderValues();
+        });
+
+        window.addEventListener('languageChanged', renderValues);
+    </script>
+</body>
+</html>
