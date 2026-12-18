@@ -2002,7 +2002,7 @@ const ideologies = {
         foreign: "Internationalism"
     },
     "Juche": {
-        group: "Marxist",
+        group: "Third Position",
         color: "#C00000",
         economics: "state_socialism",
         resource_management: "collective_distribution",
@@ -2078,7 +2078,7 @@ const ideologies = {
         territorial_organization: ["federalism", "regionalism"]
     },
     "Dengism": {
-        group: "Marxist",
+        group: "Socialist",
         color: "#DE2910",
         economics: "state_capitalism",
         resource_management: "state_enterprise_revenue",
@@ -2143,7 +2143,7 @@ const ideologies = {
         foreign: "Interventionism"
     },
     "Cyber-Communism": {
-        group: "Marxist",
+        group: "Socialist",
         color: "#872235ff",
         economics: "cybernetic_socialism",
         resource_management: "collective_distribution",
@@ -2203,7 +2203,7 @@ const ideologies = {
         foreign: "Non_Interventionism"
     },
     "Council Communism": {
-        group: "Left-Libertarian",
+        group: "Marxist",
         color: "#740909ff",
         economics: ["free_socialism", "communization"],
         resource_management: "collective_distribution",
@@ -2760,17 +2760,6 @@ const ideologies = {
         social_control: ["permissivism", "civil_libertarianism"],
         territorial_organization: "confederalism"
     },
-    "Post-left": {
-        group: "Centre-Anarchist",
-        color: "#700000",
-        economics: "communization",
-        resource_management: "collective_distribution",
-        culture: ["postmodernism", "amoralism"],
-        authority: "anarchism",
-        nation: "egoism",
-        social_control: "permissivism",
-        territorial_organization: "anti_organizationalism"
-    },
     "Anarcho-Transhumanism": {
         group: "Centre-Anarchist",
         color: "#3a6073ff",
@@ -3299,20 +3288,6 @@ const ideologies = {
         philosophical_values: ["dialectical_materialism", "hegelianism"],
         ethical_values: "collectivism",
         praxis_ideologies: "dual_power"
-    },
-    "Third Worldism": {
-        group: "Marxist",
-        color: "#39762cff",
-        economics: "state_socialism",
-        resource_management: "collective_distribution",
-        culture: "progressivism",
-        authority: "partocracy",
-        nation: "pan_nationalism",
-        foreign: ["alter_globalism", "Internationalism"],
-        technology: "industrialism",
-        philosophical_values: "dialectical_materialism",
-        ethical_values: "collectivism",
-        praxis_ideologies: "revolutionary_vanguardism"
     },
     "Austromarxism": {
         group: "Marxist",
@@ -4560,6 +4535,272 @@ const ideologies = {
         ethical_values: ["authenticity", "perfectionism", "individualism"],
         praxis_ideologies: ["acceleration_strategy", "prefigurative_politics"]
     },
+    /* ===============================
+        ADDED: post-structuralist, Marxist, and related ideologies
+    =============================== */
+    "Anarcho-Nihilism": {
+        group: "Left-Anarchist",
+        color: "#76602cff",
+        culture: ["amoralism", "postmodernism"],
+        authority: "anarchism",
+        nation: "egoism",
+        technology: "neoluddism",
+        social_control: "permissivism",
+        territorial_organization: "anti_organizationalism",
+        philosophical_values: "nihilism",
+        ethical_values: "moral_relativism",
+        praxis_ideologies: ["spontaneous_insurrection", "strategic_withdrawal"]
+    },
+    "Deleuzianism": {
+        group: "Left-Libertarian",
+        color: "#765b2cff",
+        culture: "postmodernism",
+        authority: ["anarchism", "polycentrism"],
+        nation: "Cosmopolitanism",
+        technology: "posthumanism",
+        social_control: "permissivism",
+        territorial_organization: "anti_organizationalism",
+        philosophical_values: ["spinozism", "nietzscheanism"],
+        ethical_values: "authenticity",
+        praxis_ideologies: ["prefigurative_politics", "spontaneous_insurrection"]
+    },
+    "Foucauldianism": {
+        group: "Left-Libertarian",
+        color: "#762c4aff",
+        culture: "postmodernism",
+        authority: "anarchism",
+        nation: "Cosmopolitanism",
+        social_control: ["civil_libertarianism", "permissivism"],
+        territorial_organization: "anti_organizationalism",
+        philosophical_values: ["nietzscheanism", "relativism", "skepticism"],
+        ethical_values: "authenticity",
+        praxis_ideologies: ["community_organizing", "civil_disobedience"]
+    },
+    "Ontological Anarchism": {
+        group: "Centre-Anarchist",
+        color: "#2c6776ff",
+        culture: ["alternative_modernism", "postmodernism"],
+        authority: "anarchism",
+        nation: "egoism",
+        social_control: "permissivism",
+        territorial_organization: "anti_organizationalism",
+        philosophical_values: ["gnosticism", "relativism"],
+        ethical_values: ["authenticity", "individualism"],
+        praxis_ideologies: ["prefigurative_politics", "strategic_withdrawal"]
+    },
+    "Structural Marxism": {
+        group: "Marxist",
+        color: "#76462cff",
+        economics: ["state_socialism", "communization"],
+        resource_management: "collective_distribution",
+        culture: "progressivism",
+        authority: "partocracy",
+        nation: "Cosmopolitanism",
+        foreign: "Internationalism",
+        technology: "industrialism",
+        territorial_organization: "federalism",
+        philosophical_values: ["dialectical_materialism", "materialism", "rationalism"],
+        ethical_values: "collectivism",
+        praxis_ideologies: ["mass_party_building", "popular_education"]
+    },
+    "Post-Operaismo": {
+        group: "Left-Libertarian",
+        color: "#62762cff",
+        economics: "communization",
+        resource_management: "ubi_dividend",
+        culture: ["postmodernism", "progressivism"],
+        authority: ["participatory_democracy", "anarchism"],
+        nation: "Cosmopolitanism",
+        foreign: "alter_globalism",
+        technology: ["posthumanism", "open_source_commons"],
+        social_control: "permissivism",
+        territorial_organization: "confederalism",
+        philosophical_values: ["spinozism", "materialism"],
+        ethical_values: ["collectivism", "altruism"],
+        praxis_ideologies: ["prefigurative_politics", "community_organizing"]
+    },
+    "Agonistic Democracy": {
+        group: "Centre-Left",
+        color: "#763a2cff",
+        culture: ["progressivism", "postmodernism"],
+        authority: ["representative_democracy", "participatory_democracy"],
+        nation: "Cosmopolitanism",
+        foreign: "alter_globalism",
+        social_control: "civil_libertarianism",
+        territorial_organization: "federalism",
+        philosophical_values: ["relativism", "skepticism"],
+        ethical_values: "reciprocal_ethics",
+        praxis_ideologies: ["populist_mobilization", "mass_party_building"]
+    },
+    "Posthuman Anarchism": {
+        group: "Left-Anarchist",
+        color: "#4b2c76ff",
+        culture: ["alternative_modernism", "progressivism"],
+        authority: "anarchism",
+        nation: "Cosmopolitanism",
+        technology: ["posthumanism", "environmentalism"],
+        social_control: "permissivism",
+        territorial_organization: "confederalism",
+        philosophical_values: ["naturalism", "spinozism"],
+        ethical_values: ["ecocentrism", "compassionism"],
+        praxis_ideologies: ["prefigurative_politics", "mutual_aid"]
+    },
+    "Post-Foundationalism": {
+        group: "Left-Libertarian",
+        color: "#762c44ff",
+        culture: "postmodernism",
+        authority: ["participatory_democracy", "anarchism"],
+        nation: "Cosmopolitanism",
+        social_control: "civil_libertarianism",
+        territorial_organization: "municipalism",
+        philosophical_values: ["relativism", "skepticism", "phenomenology"],
+        ethical_values: ["moral_relativism", "authenticity"],
+        praxis_ideologies: "prefigurative_politics"
+    },
+    "Libidinal Economy": {
+        group: "Left-Libertarian",
+        color: "#582c76ff",
+        economics: ["gift_economy", "free_socialism"],
+        culture: ["libertinism", "postmodernism"],
+        authority: "anarchism",
+        nation: "Cosmopolitanism",
+        social_control: "permissivism",
+        territorial_organization: "anti_organizationalism",
+        philosophical_values: ["nietzscheanism", "materialism"],
+        ethical_values: ["authenticity", "hedonism"],
+        praxis_ideologies: ["spontaneous_insurrection", "prefigurative_politics"]
+    },
+    "Marxism": {
+        group: "Marxist",
+        color: "#2c5a76ff",
+        economics: ["communization", "state_socialism"],
+        resource_management: "collective_distribution",
+        culture: ["progressivism", "secular_humanism"],
+        authority: ["councilism", "partocracy"],
+        nation: "Cosmopolitanism",
+        foreign: "Internationalism",
+        technology: ["industrialism", "prometheanism"],
+        territorial_organization: "federalism",
+        philosophical_values: ["dialectical_materialism", "materialism", "determinism"],
+        ethical_values: "collectivism",
+        praxis_ideologies: ["mass_party_building", "agitation_propaganda"]
+    },
+    "Leninism": {
+        group: "Marxist",
+        color: "#40762cff",
+        economics: "state_socialism",
+        resource_management: "collective_distribution",
+        culture: ["progressivism", "secular_humanism"],
+        authority: "partocracy",
+        nation: "Cosmopolitanism",
+        foreign: "Internationalism",
+        technology: ["industrialism", "prometheanism"],
+        social_control: "regimentalism",
+        territorial_organization: "hypercentralism",
+        philosophical_values: ["dialectical_materialism", "materialism"],
+        ethical_values: "collectivism",
+        praxis_ideologies: ["revolutionary_vanguardism", "agitation_propaganda"]
+    },
+    "Marxist Humanism": {
+        group: "Marxist",
+        color: "#764f2cff",
+        economics: ["communization", "free_socialism"],
+        resource_management: "collective_distribution",
+        culture: ["progressivism", "secular_humanism"],
+        authority: "councilism",
+        nation: "Cosmopolitanism",
+        foreign: "Internationalism",
+        territorial_organization: "confederalism",
+        philosophical_values: ["dialectical_materialism", "humanism"],
+        ethical_values: ["collectivism", "compassionism"],
+        praxis_ideologies: ["prefigurative_politics", "popular_education"]
+    },
+    "Critical Theory": {
+        group: "Marxist",
+        color: "#76422cff",
+        economics: "communization",
+        culture: ["progressivism", "postmodernism"],
+        authority: "councilism",
+        nation: "Cosmopolitanism",
+        social_control: "civil_libertarianism",
+        philosophical_values: ["dialectical_materialism", "hegelianism"],
+        ethical_values: ["collectivism", "authenticity"],
+        praxis_ideologies: ["popular_education", "prefigurative_politics"]
+    },
+    "Analytical Marxism": {
+        group: "Marxist",
+        color: "#68762cff",
+        economics: ["market_socialism", "state_socialism"],
+        resource_management: "Progressive_Taxation",
+        culture: ["progressivism", "secular_humanism"],
+        authority: "representative_democracy",
+        nation: "Cosmopolitanism",
+        foreign: "Internationalism",
+        philosophical_values: ["materialism", "rationalism", "empiricism"],
+        ethical_values: ["collectivism", "contractualism"],
+        praxis_ideologies: ["reformism", "popular_education"]
+    },
+    "Third Worldism": {
+        group: "Marxist",
+        color: "#39762cff",
+        economics: ["state_socialism", "communization"],
+        resource_management: "collective_distribution",
+        culture: "progressivism",
+        authority: "partocracy",
+        nation: "Cosmopolitanism",
+        foreign: ["alter_globalism", "Internationalism"],
+        technology: "industrialism",
+        territorial_organization: "federalism",
+        philosophical_values: ["dialectical_materialism", "materialism"],
+        ethical_values: "collectivism",
+        praxis_ideologies: ["guerrilla_warfare", "revolutionary_vanguardism"]
+    },
+    "Gaddafism": {
+        group: "Third Position",
+        color: "#2c5b76ff",
+        economics: ["state_socialism", "islamic_economics"],
+        resource_management: "collective_distribution",
+        culture: "progressive_conservatism",
+        authority: ["councilism", "autocracy"],
+        nation: "pan_nationalism",
+        foreign: "non_alignment",
+        technology: "industrialism",
+        social_control: "regimentalism",
+        territorial_organization: "municipalism",
+        philosophical_values: "pragmatism",
+        ethical_values: ["collectivism", "divine_command"],
+        praxis_ideologies: ["coup_detat", "populist_mobilization"]
+    },
+    "Fockewulfism": {
+        group: "Third Position",
+        color: "#55762cff",
+        economics: "hierarchical_communism",
+        resource_management: "collective_distribution",
+        culture: "futurism",
+        authority: "syndicracy",
+        nation: "romantic_nationalism",
+        foreign: "Realpolitik",
+        technology: "industrialism",
+        social_control: "regimentalism",
+        territorial_organization: "centralism",
+        philosophical_values: "actual_idealism",
+        ethical_values: "ethical_statism",
+        praxis_ideologies: "general_strike"
+    },
+    "Post-Structuralism": {
+        group: "Left-Libertarian",
+        color: "#76352cff",
+        culture: ["postmodernism", "alternative_modernism"],
+        authority: ["anarchism", "participatory_democracy"],
+        nation: "Cosmopolitanism",
+        foreign: "alter_globalism",
+        technology: "posthumanism",
+        social_control: ["permissivism", "civil_libertarianism"],
+        territorial_organization: ["anti_organizationalism", "municipalism"],
+        philosophical_values: ["relativism", "skepticism", "phenomenology", "nietzscheanism"],
+        ethical_values: ["moral_relativism", "authenticity"],
+        praxis_ideologies: ["prefigurative_politics", "popular_education"]
+    },
 };
 /*
 "": {
@@ -4799,7 +5040,6 @@ const philosophicalSchoolAssociations = {
     "Police Labourism": ["machiavellianism", "hobbesianism", "legalism"],
     "Post-Anarchism": ["nietzscheanism", "cynicism", "relativism", "skepticism", "existentialism", "absurdism"],
     "Post-Soviet Autocracy": ["machiavellianism"],
-    "Post-left": ["nietzscheanism", "cynicism", "relativism", "stirnerism", "existentialism", "absurdism"],
     "Progressive Helveticism": ["rousseauianism"],
     "Progressive Social Authoritarianism": ["machiavellianism", "legalism"],
     "Putinism": ["machiavellianism"],
@@ -4915,7 +5155,6 @@ const ethicalSchoolAssociations = {
     "Pilsudskiism": ["honor_ethics"],
     "Platonic Guardianship": ["eudaimonism"],
     "Post-Anarchism": ["authenticity"],
-    "Post-left": ["authenticity"],
     "Radical Enlightenment": ["moral_sentimentalism"],
     "Rawlsianism": ["contractualism"],
     "Revisionist Zionism": ["honor_ethics"],
@@ -5167,7 +5406,6 @@ const praxisAssignments = {
     "Posadism": ["revolutionary_vanguardism"],
     "Post-Anarchism": ["prefigurative_politics"],
     "Post-Soviet Autocracy": ["reformism"],
-    "Post-left": ["prefigurative_politics"],
     "Progressive Corporatism": ["trade_unionism"],
     "Progressive Helveticism": ["reformism"],
     "Progressive Social Authoritarianism": ["reformism"],
@@ -5662,7 +5900,8 @@ const addedValues = {
     "technology": [
         "appropriate_technology",
         "open_source_commons",
-        "degrowth"
+        "degrowth",
+        "meliorism"
     ],
     "social_control": [
         "rehabilitationism",
@@ -5740,6 +5979,9 @@ const addedValueGroups = {
         ],
         "commons_tech": [
             "open_source_commons"
+        ],
+        "industrial_core": [
+            "meliorism"
         ]
     },
     "social_control": {
@@ -5795,7 +6037,8 @@ const addedValueSources = {
     "bioregionalism": "https://en.wikipedia.org/wiki/Bioregionalism",
     "supranational_union": "https://en.wikipedia.org/wiki/Flag_of_Europe",
     "slavery_system": "https://en.wikipedia.org/wiki/Slavery",
-    "futurism": "https://en.wikipedia.org/wiki/Arditi"
+    "futurism": "https://en.wikipedia.org/wiki/Arditi",
+    "meliorism": "https://en.wikipedia.org/wiki/The_Crystal_Palace"
 };
 
 const addedValueAssociations = {
@@ -5812,14 +6055,16 @@ const addedValueAssociations = {
     "Bleeding-Heart Libertarianism": {"resource_management": ["ubi_dividend"], "social_control": ["harm_reduction"]},
     "Carlism": {"authority": ["elective_monarchy"]},
     "Catholic Social Teaching": {"culture": ["traditional_progressivism"]},
-    "Christian Democracy": {"foreign": ["collective_security"], "territorial_organization": ["supranational_union"], "culture": ["traditional_progressivism"]},
+    "Christian Democracy": {"foreign": ["collective_security"], "territorial_organization": ["supranational_union"], "culture": ["traditional_progressivism"], "technology": ["meliorism"]},
     "Christian Social Democracy": {"social_control": ["rehabilitationism"], "culture": ["traditional_progressivism"]},
     "Civic Republicanism": {"territorial_organization": ["city_state"]},
     "Clerical Conservatism": {"culture": ["puritanism"]},
     "Communal Distributism": {"nation": ["localism"]},
     "Communalism": {"authority": ["participatory_democracy"], "nation": ["localism"]},
+    "Compassionate Conservatism": {"technology": ["meliorism"]},
     "Confucian Meritocracy": {"authority": ["epistocracy"]},
     "Conservative Social Democracy": {"culture": ["traditional_progressivism"]},
+    "Conservative Technoliberalism": {"technology": ["meliorism"]},
     "Cosmopolitan Distributism": {"territorial_organization": ["supranational_union"]},
     "Council Communism": {"authority": ["participatory_democracy"]},
     "Crypto-Anarchism": {"technology": ["open_source_commons"]},
@@ -5835,6 +6080,7 @@ const addedValueAssociations = {
     "Eco-Socialism": {"technology": ["appropriate_technology", "degrowth"], "territorial_organization": ["bioregionalism"]},
     "Ego-Communism": {"culture": ["libertinism"]},
     "Ego-Mutualism": {"culture": ["libertinism"]},
+    "Fabian Socialism": {"technology": ["meliorism"]},
     "Feudal Monarchism": {"authority": ["elective_monarchy"]},
     "Fourierism": {"technology": ["appropriate_technology"]},
     "Free-Market Conservatism": {"resource_management": ["fair_tax"]},
@@ -5843,7 +6089,7 @@ const addedValueAssociations = {
     "Gaullism": {"nation": ["assimilationism"], "foreign": ["non_alignment"]},
     "Geolibertarianism": {"resource_management": ["ubi_dividend"]},
     "Green Anarchism": {"technology": ["appropriate_technology", "degrowth"], "territorial_organization": ["bioregionalism"]},
-    "Green Social Democracy": {"resource_management": ["wealth_tax"], "technology": ["degrowth"]},
+    "Green Social Democracy": {"resource_management": ["wealth_tax"], "technology": ["degrowth", "meliorism"]},
     "Helvetic Model": {"authority": ["participatory_democracy"], "nation": ["localism"]},
     "Hoppeanism": {"authority": ["kritarchy"]},
     "Hoxhaism": {"foreign": ["autarky"]},
@@ -5869,10 +6115,12 @@ const addedValueAssociations = {
     "Neo-Gaullism": {"nation": ["assimilationism"]},
     "Neolibertarianism": {"resource_management": ["fair_tax"]},
     "Network State": {"territorial_organization": ["city_state"]},
+    "New Deal Liberalism": {"technology": ["meliorism"]},
     "Nkrumaism": {"foreign": ["non_alignment"]},
-    "Nordic Model": {"resource_management": ["wealth_tax", "sovereign_wealth_fund"], "social_control": ["rehabilitationism"]},
+    "Nordic Model": {"resource_management": ["wealth_tax", "sovereign_wealth_fund"], "social_control": ["rehabilitationism"], "technology": ["meliorism"]},
     "Objectivism": {"resource_management": ["fair_tax"]},
-    "Ordoliberalism": {"economics": ["stakeholder_capitalism"]},
+    "One-Nation Conservatism": {"technology": ["meliorism"]},
+    "Ordoliberalism": {"economics": ["stakeholder_capitalism"], "technology": ["meliorism"]},
     "Paleoconservatism": {"culture": ["puritanism"]},
     "Paleolibertarianism": {"resource_management": ["fair_tax"]},
     "Panarchism": {"authority": ["kritarchy"]},
@@ -5882,34 +6130,38 @@ const addedValueAssociations = {
     "Platonic Guardianship": {"authority": ["epistocracy"]},
     "Police Labourism": {"social_control": ["zero_tolerance"]},
     "Post-Soviet Autocracy": {"resource_management": ["sovereign_wealth_fund"]},
-    "Post-left": {"culture": ["libertinism"]},
+    "Progressivism": {"technology": ["meliorism"]},
     "Proutism": {"technology": ["appropriate_technology"]},
     "Putinism": {"resource_management": ["sovereign_wealth_fund"], "social_control": ["zero_tolerance"]},
     "Radicalism": {"nation": ["assimilationism"]},
-    "Rawlsianism": {"nation": ["constitutional_patriotism"]},
+    "Rawlsianism": {"nation": ["constitutional_patriotism"], "technology": ["meliorism"]},
     "Reaganism": {"resource_management": ["fair_tax"]},
     "Red Toryism": {"culture": ["folk_traditionalism", "traditional_progressivism"], "nation": ["localism"]},
     "Right-Social Authoritarianism": {"social_control": ["zero_tolerance"]},
+    "Rockefeller Republicanism": {"technology": ["meliorism"]},
     "Sankarism": {"foreign": ["non_alignment", "autarky"]},
     "Serenissimism": {"authority": ["elective_monarchy"], "territorial_organization": ["city_state"]},
     "Singularitarianism": {"authority": ["epistocracy"]},
-    "Social Democracy": {"resource_management": ["wealth_tax"], "social_control": ["rehabilitationism"]},
+    "Social Democracy": {"resource_management": ["wealth_tax"], "social_control": ["rehabilitationism"], "technology": ["meliorism"]},
     "Social Distributism": {"culture": ["traditional_progressivism"]},
     "Social Gaullism": {"nation": ["assimilationism"], "culture": ["traditional_progressivism"]},
     "Social Georgism": {"resource_management": ["wealth_tax"]},
-    "Social Liberalism": {"economics": ["stakeholder_capitalism"], "nation": ["constitutional_patriotism"], "foreign": ["collective_security"]},
+    "Social Liberalism": {"economics": ["stakeholder_capitalism"], "nation": ["constitutional_patriotism"], "foreign": ["collective_security"], "technology": ["meliorism"]},
     "Social Libertarianism": {"resource_management": ["ubi_dividend"], "social_control": ["harm_reduction"]},
     "Social-Helveticism": {"nation": ["localism"]},
     "Solarpunk Anarchism": {"economics": ["gift_economy"], "technology": ["appropriate_technology"], "territorial_organization": ["bioregionalism"]},
+    "Stakeholder Capitalism": {"technology": ["meliorism"]},
     "Stirnerite Egoism": {"culture": ["libertinism"]},
     "Swadeshi": {"culture": ["traditional_progressivism"]},
+    "Technoliberalism": {"technology": ["meliorism"]},
     "Theocratic Distributism": {"culture": ["puritanism"]},
-    "Third Way": {"economics": ["stakeholder_capitalism"], "foreign": ["collective_security"], "territorial_organization": ["supranational_union"]},
+    "Third Way": {"economics": ["stakeholder_capitalism"], "foreign": ["collective_security"], "territorial_organization": ["supranational_union"], "technology": ["meliorism"]},
     "Titoism": {"foreign": ["non_alignment"]},
     "Traditionalist Anarcho-Distributism": {"culture": ["folk_traditionalism"]},
     "Transatlantic Federalism": {"nation": ["constitutional_patriotism"], "foreign": ["collective_security"], "territorial_organization": ["supranational_union"]},
     "Ujamaa": {"foreign": ["non_alignment", "autarky"]},
     "Volkism": {"culture": ["folk_traditionalism"]},
+    "Whiggism": {"technology": ["meliorism"]},
     "Yarvinism": {"authority": ["kritarchy"], "territorial_organization": ["city_state"]},
     "Zapatismo": {"authority": ["participatory_democracy"]}
 };
@@ -5968,3 +6220,8 @@ const addedValueAssociations = {
     clearValue('Stalinism', 'culture');
     setValue('Juche', 'social_control', ['regimentalism', 'totalism']);
 })();
+
+// People credited for supplied icon artwork (shown on the value's description page).
+const iconCredits = {
+    traditional_progressivism: "@k.6746 (Discord)"
+};

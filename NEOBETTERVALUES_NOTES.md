@@ -86,9 +86,9 @@ All icons made for this project (philosophical, ethical, praxis, and the 20 rema
 - The Italian Fascism, National-Socialism, and Sansepolcrismo descriptions (all five languages) now name the terms used in their own doctrines and anthems.
 - Supranational Union's icon was redrawn as the European flag's circle of stars. Alternative Modernism keeps its original ouroboros icon (a redraw as Italian Rationalist architecture was tried and reverted at the author's request); its source link points to the Ouroboros article.
 
-## v1.2 (menu and tools)
+## v1.3 (menu and tools)
 
-The version badge next to the title reads v1.2 (it is also stamped on exported images). Added since the first menu rework:
+The version badge next to the title reads v1.3 (it is also stamped on exported images). Added since the first menu rework:
 
 - A Discord button on the main menu (opens https://discord.gg/BMCMkN4qNA in a new tab).
 - Clicking any value (on the Values, Results, or Custom pages) opens its description page, which now lists every ideology that holds that value.
@@ -97,3 +97,5 @@ The version badge next to the title reads v1.2 (it is also stamped on exported i
 - "Copy share link" copies a results.html link with the result encoded in the URL hash.
 - Search boxes on the Values and Ideologies pages (the Ideologies box also matches the names of values an ideology holds).
 - New ideology: Existentialist Accelerationism.
+
+See `CHANGELOG.md` for the full list of changes since the uploaded build, including the complex (multi-answer) test, the Marxist-group rework, Technological Meliorism, the icon variety pass, and Fockewulfism.

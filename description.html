@@ -242,6 +242,13 @@
 
                 if (cat) appendValueHolders(container, id, cat);
 
+                if (typeof iconCredits !== 'undefined' && iconCredits[id]) {
+                    const credit = document.createElement('p');
+                    credit.className = 'icon-credit';
+                    credit.innerText = I18n.t('iconBy').replace('{name}', iconCredits[id]);
+                    container.appendChild(credit);
+                }
+
                 const rawSource = (typeof iconSources !== 'undefined' && iconSources[id]) ? iconSources[id].trim() : "";
                 const isAiGenerated = rawSource.toLowerCase() === "ai" || (typeof aiGeneratedIcons !== 'undefined' && aiGeneratedIcons.includes(id));
 

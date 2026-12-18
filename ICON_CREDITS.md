@@ -20,3 +20,7 @@ The Hierarchical Communism icon is the original artwork from the first upload, r
 The icons for the 29 newer values in the original nine categories (Islamic Economics through Supranational Union) were made in the same badge style.
 
 The Futurism icon (dagger and oak branches) is the supplied SVG, unchanged. The Alternative Modernism icon is the original ouroboros, unchanged. The Slavery System icon (iron shackles), and the Supranational Union icon (a circle of twelve stars, the European flag motif) were drawn directly for this project. The Corporatism and Social Corporatism icons keep their original fasces, the emblem of the Fascist-era Chamber of Fasces and Corporations.
+
+Many generated icons now use detailed illustrations from Game-icons.net (https://game-icons.net), licensed CC BY 3.0 and credited to the individual contributors named there, including Lorc and Delapouite. The glyphs were recolored and placed inside badges made for this project.
+
+The Traditional Progressivism icon is credited to @k.6746 on Discord.

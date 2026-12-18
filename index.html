@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NeoBetterValues v1.2</title>
+    <title>NeoBetterValues v1.3</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg" href="icon.svg">
     <script src="theme.js"></script>
@@ -28,7 +28,7 @@
     <div class="main-container menu-page">
         <header class="menu-hero">
             <div class="menu-eyebrow" data-i18n="menuEyebrow">Political values &amp; ideology test</div>
-            <h1>NeoBetterValues <span class="version-badge">v1.2</span></h1>
+            <h1>NeoBetterValues <span class="version-badge">v1.3</span></h1>
             <p class="menu-tagline" data-i18n="menuTagline">Answer a few questions and see where your values land across twelve dimensions.</p>
             <div class="menu-stats" aria-label="Test size">
                 <span class="menu-stat"><b id="stat-dimensions">12</b><span data-i18n="statDimensions">dimensions</span></span>
@@ -37,19 +37,23 @@
             </div>
         </header>
 
-        <aside class="menu-announcement" aria-label="Project announcement">
-            <span class="menu-announcement-label">Project notice</span>
-            <p>NeoBetterValues links will be changing soon. Keep an eye on GitHub for updated links, and join the Discord server to stay informed and follow development.</p>
-        </aside>
-
         <nav id="buttons" class="menu-nav">
-            <button class="menu-primary" onclick="location.href='Instruction.html'">
-                <span class="menu-primary-text">
-                    <span class="menu-title" data-i18n="start">Start</span>
-                    <span class="menu-desc" data-i18n="menuStartDesc">Take the full test and get your ideology.</span>
-                </span>
-                <svg class="menu-arrow" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </button>
+            <div class="menu-primary-row">
+                <button class="menu-primary" onclick="location.href='Instruction.html'">
+                    <span class="menu-primary-text">
+                        <span class="menu-title" data-i18n="start">Start</span>
+                        <span class="menu-desc" data-i18n="menuSimpleDesc">Simple test: one answer per category.</span>
+                    </span>
+                    <svg class="menu-arrow" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <button class="menu-primary menu-primary-alt" onclick="location.href='complex.html'">
+                    <span class="menu-primary-text">
+                        <span class="menu-title" data-i18n="menuComplexTitle">Complex test</span>
+                        <span class="menu-desc" data-i18n="menuComplexDesc">Pick several answers per category to show your whole belief.</span>
+                    </span>
+                    <svg class="menu-arrow" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+            </div>
 
             <div class="menu-grid">
                 <button class="menu-card" onclick="location.href='custom.html'">

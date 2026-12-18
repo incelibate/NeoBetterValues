@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoBetterValues - Complex results</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg" href="icon.svg">
+    <script src="theme.js"></script>
+    <script src="translations.js"></script>
+    <script src="i18n.js"></script>
+    <script src="data.js"></script>
+    <script src="export.js"></script>
+    <script src="complex-match.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <h1 data-i18n="complexResultsTitle">Complex results</h1>
+        <p id="shared-note" class="shared-note" style="display:none" data-i18n="sharedResultsNote">You are viewing shared results.</p>
+        <p id="results-notice" class="shared-note"></p>
+        <div id="label"></div>
+        <div id="secondary-label" style="display:none"></div>
+        <h2 class="category-title" data-i18n="topMatches">Top matches</h2>
+        <div id="ranking" class="values-flex-container"></div>
+        <h2 class="category-title" data-i18n="yourPositions">Your positions</h2>
+        <div id="picks"></div>
+        <div id="buttons">
+            <button type="button" onclick="NBV.exportImage(window.__flatResults)" data-i18n="exportImage">Save as image</button>
+            <button type="button" onclick="copyComplexLink(this)" data-i18n="copyShareLink">Copy share link</button>
+            <button onclick="location.href='complex.html'" data-i18n="retakeComplex">Retake the complex test</button>
+            <button onclick="location.href='index.html'" data-i18n="backToMenu">Back to menu</button>
+        </div>
+    </div>
+    <script>
+        function loadMulti() {
+            const m = /[#&]m=([^&]+)/.exec(location.hash || '');
+            if (m) { const r = NBV.decodeResults(decodeURIComponent(m[1])); if (r) { window.__shared = true; return r; } }
+            try { return JSON.parse(localStorage.getItem('quizResultsMulti') || '{}'); } catch (e) { return {}; }
+        }
+
+        async function copyComplexLink(btn) {
+            const base = location.href.split('#')[0].split('?')[0];
+            const url = base + '#m=' + encodeURIComponent(NBV.encodeResults(window.__multi));
+            try { await navigator.clipboard.writeText(url); const o = btn.innerText; btn.innerText = I18n.t('linkCopied'); setTimeout(() => btn.innerText = o, 1800); }
+            catch (e) { window.prompt(I18n.t('copyShareLink'), url); }
+        }
+
+        function render() {
+            const multi = loadMulti();
+            window.__multi = multi;
+            window.__flatResults = multi;
+            document.getElementById('shared-note').style.display = window.__shared ? 'block' : 'none';
+            const notice = document.getElementById('results-notice');
+            const label = document.getElementById('label'), secondary = document.getElementById('secondary-label');
+            const rankingEl = document.getElementById('ranking'), picks = document.getElementById('picks');
+            label.innerHTML = ''; label.removeAttribute('style'); label.className = ''; secondary.style.display = 'none'; secondary.innerHTML = '';
+            rankingEl.innerHTML = ''; picks.innerHTML = ''; notice.innerText = '';
+
+            // positions grouped by category
+            categories.forEach(c => {
+                const ids = NBVComplex.asArray(multi[c]);
+                if (!ids.length) return;
+                const section = document.createElement('div'); section.className = 'category-section';
+                const t = document.createElement('h3'); t.className = 'category-title'; t.innerText = I18n.getCategoryTitle(c); section.appendChild(t);
+                const flex = document.createElement('div'); flex.className = 'values-flex-container';
+                ids.forEach(id => {
+                    const a = document.createElement('a'); a.className = 'result-item'; a.href = `description.html?id=${id}&cat=${c}`;
+                    a.style.textDecoration = 'none'; a.style.color = 'inherit';
+                    a.appendChild(createValueIcon(c, id, 'result-icon', I18n.getValueName(c, id)));
+                    const p = document.createElement('p'); p.className = 'result-text'; p.innerText = I18n.getValueName(c, id); a.appendChild(p);
+                    flex.appendChild(a);
+                });
+                section.appendChild(flex); picks.appendChild(section);
+            });
+
+            const { ranking, answeredCount } = NBVComplex.rank(multi);
+            if (answeredCount < 2 || !ranking.length) { notice.innerText = I18n.t(answeredCount === 0 ? 'noResultsYet' : 'incompleteResults'); return; }
+            const top = ranking[0];
+            label.className = 'label-bubble';
+            label.style.backgroundColor = labelColors[top.label] || '#7a7a7a';
+            label.style.fontSize = '2rem'; label.style.padding = '18px 40px'; label.style.display = 'inline-block';
+            label.innerHTML = `<a href="description.html?id=${encodeURIComponent(top.label)}&type=ideology" style="color:inherit;text-decoration:none">${I18n.getIdeologyName(top.label)} (${top.percentage}%)</a>`;
+            if (ranking[1]) {
+                secondary.style.display = 'block';
+                secondary.innerText = `${I18n.getIdeologyName(ranking[1].label)} (${ranking[1].percentage}%)`;
+                secondary.style.border = '3px solid ' + (labelColors[ranking[1].label] || '#7a7a7a');
+                secondary.style.borderRadius = '22px'; secondary.style.padding = '8px 22px'; secondary.style.margin = '14px auto'; secondary.style.display = 'table';
+                secondary.style.color = labelColors[ranking[1].label] || '#7a7a7a';
+            }
+            ranking.slice(0, 12).forEach(r => {
+                const a = document.createElement('a'); a.className = 'label-bubble'; a.href = `description.html?id=${encodeURIComponent(r.label)}&type=ideology`;
+                a.style.backgroundColor = labelColors[r.label] || '#7a7a7a'; a.style.textDecoration = 'none';
+                a.style.margin = '6px'; a.style.padding = '8px 18px'; a.style.fontSize = '1rem';
+                a.innerText = `${I18n.getIdeologyName(r.label)} \u00b7 ${r.percentage}%`;
+                rankingEl.appendChild(a);
+            });
+        }
+        document.addEventListener('DOMContentLoaded', render);
+        window.addEventListener('languageChanged', render);
+    </script>
+</body>
+</html>

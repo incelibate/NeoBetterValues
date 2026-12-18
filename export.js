@@ -1,6 +1,6 @@
-/* NeoBetterValues v1.2: shared helpers for exporting results as an image and sharing results by link. */
+/* NeoBetterValues v1.3: shared helpers for exporting results as an image and sharing results by link. */
 const NBV = (function () {
-    const VERSION = 'v1.2';
+    const VERSION = 'v1.3';
 
     function cssVar(name, fallback) {
         const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -109,7 +109,11 @@ const NBV = (function () {
         const textDim = cssVar('--text-dim', '#a1a1aa');
         const accent = cssVar('--accent-primary', '#e4e4e7');
 
-        const entries = categories.filter(c => results && results[c]).map(c => ({ category: c, id: results[c] }));
+        const entries = [];
+        categories.forEach(c => {
+            const v = results && results[c];
+            (Array.isArray(v) ? v : (v ? [v] : [])).forEach(id => entries.push({ category: c, id }));
+        });
         const primary = readLabel('label');
         const secondary = readLabel('secondary-label');
 

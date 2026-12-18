@@ -955,39 +955,6 @@ a:hover {
     max-width: 520px;
 }
 
-/* Main menu project announcement */
-.menu-announcement {
-    box-sizing: border-box;
-    max-width: 760px;
-    width: 100%;
-    margin: 0 auto 26px;
-    padding: 18px 24px;
-    border: 1px solid var(--card-border);
-    border-left: 3px solid var(--accent-primary);
-    border-radius: var(--radius-lg);
-    background-color: var(--card-bg);
-    text-align: left;
-    box-shadow: var(--soft-shadow);
-}
-
-.menu-announcement-label {
-    display: block;
-    margin-bottom: 5px;
-    color: var(--accent-primary);
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
-.menu-announcement p {
-    margin: 0;
-    color: var(--text-dim);
-    font-size: 0.92rem;
-    font-weight: 500;
-    line-height: 1.55;
-}
-
 .menu-stats {
     display: flex;
     justify-content: center;
@@ -1130,7 +1097,7 @@ button.menu-card:hover .menu-desc {
 }
 
 
-/* ===== v1.2 additions ===== */
+/* ===== v1.3 additions ===== */
 .version-badge {
     display: inline-block;
     font-size: 0.3em;
@@ -1228,4 +1195,90 @@ button.menu-discord:hover .menu-desc {
 .menu-external {
     flex-shrink: 0;
     opacity: 0.7;
+}
+
+
+/* ===== v1.3 complex mode ===== */
+.menu-primary-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    width: 100%;
+}
+
+button.menu-primary-alt {
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--card-border);
+}
+
+button.menu-primary-alt:hover {
+    background-color: var(--text-primary);
+    color: var(--bg-color);
+}
+
+.menu-primary-row .menu-primary .menu-title { font-size: 1.4rem; }
+.menu-primary-row .menu-primary { padding: 22px 24px; }
+
+.complex-progress {
+    color: var(--text-dim);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin: 0 0 6px;
+    text-align: center;
+}
+
+.complex-extra {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.complex-added-icon {
+    width: 96px;
+    height: 96px;
+}
+
+.complex-picked {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.complex-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 14px 4px 6px;
+    border-radius: 999px;
+    border: 1px solid var(--card-border);
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.complex-chip-icon {
+    width: 30px;
+    height: 30px;
+}
+
+#buttons button.complex-secondary {
+    background-color: transparent;
+    border: 1px dashed var(--card-border);
+    color: var(--text-dim);
+}
+
+@media (max-width: 680px) {
+    .menu-primary-row { grid-template-columns: 1fr; }
+}
+
+.icon-credit {
+    text-align: center;
+    color: var(--text-dim);
+    font-weight: 700;
+    margin: 18px 0 0;
 }
